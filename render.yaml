@@ -1,0 +1,19 @@
+services:
+  - type: worker
+    name: javana-telegram-music
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: SESSION_STRING
+        sync: false
+      - key: TARGET_CHAT_ID
+        sync: false
+      - key: PLAYER_NAME
+        value: JAVANA Music Player
